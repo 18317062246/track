@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:sqlserver://10.69.1.51;instanceName=testcase;databaseName=TableBackUp;encrypt=false;trustServerCertificate=true
+    username: sa
+    password: root@1234
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+logging:
+  level:
+    root: INFO
+    com.example.trackdemo: INFO
